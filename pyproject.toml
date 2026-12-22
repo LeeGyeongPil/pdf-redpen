@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
   "pdfplumber==0.11.10",
-  "pypdf==7.0.0",
+  "pypdf==7.2.0",
   "pillow>=13.0.0",
 ]
 
